@@ -23,6 +23,6 @@ public class Binary_Search {
                 hi = mid -1;  // Go left half
             }
         }
-         System.out.println(res >= 0 ? "Found at index: " + res : "Not found");
+        System.out.println(res >= 0 ? "Found at index: " + res : "Not found");
     }
 }

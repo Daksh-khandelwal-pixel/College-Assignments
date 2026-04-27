@@ -1,4 +1,4 @@
-package Codes;
+
 import java.util.*;
 class ElectricityBill {
     public String consumerName;

@@ -10,5 +10,7 @@ public class ReverseString {
         StringBuffer Sbuff = new StringBuffer(word);
         Sbuff.reverse();
         System.out.print("Reversed String: "+Sbuff);
+        sc.close();
     }
 }
+

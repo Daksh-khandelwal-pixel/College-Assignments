@@ -5,7 +5,7 @@ interface Drawable {
 }
 
 interface Resizable{
-    void resize(int f);
+    void resize(int size);
 }
 
 class Square implements Drawable,Resizable{
@@ -17,8 +17,8 @@ class Square implements Drawable,Resizable{
     public void draw(){
         System.out.println("Square with size = "+ side);
     }
-    public void resize(int f){
-        side *=f; // scale the side
+    public void resize(int size){
+        side *=size; // scale the side
     }
 }
 
